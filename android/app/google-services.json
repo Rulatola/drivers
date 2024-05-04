@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "768669811894",
+    "firebase_url": "https://ridesharing-1edff-default-rtdb.firebaseio.com",
+    "project_id": "ridesharing-1edff",
+    "storage_bucket": "ridesharing-1edff.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:768669811894:android:cfc3a67a4316a39d7a1217",
+        "android_client_info": {
+          "package_name": "com.ridesharing.drivers"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWxJai81UMIBR4Xt5M5aLytwnmBKtbX00"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:768669811894:android:c46a91e4ff81ec1e7a1217",
+        "android_client_info": {
+          "package_name": "com.ridesharing.users"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWxJai81UMIBR4Xt5M5aLytwnmBKtbX00"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
